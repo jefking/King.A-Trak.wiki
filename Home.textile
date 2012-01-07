@@ -1,5 +1,9 @@
 A-Trak is an asset uploading tool for Windows Azure Blob Storage. It allows you to quickly push assets out a publicly available cloud without having to go through the typical packaging process.
 
+h3. Getting Started
+
+Please see this page on how to get started with A-Trak.
+
 h3. Contributions
 
 Contributions are always welcome -- Please feel free to fork, fix, and pull request!
