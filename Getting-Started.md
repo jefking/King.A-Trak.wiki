@@ -17,5 +17,5 @@ A-Trak allows you to easily synchronize different Blob containers on Windows Azu
 
 ### Use Cases
 
-* "How we use A-Trak at RESAAS to increase developer productivity":http://jbueza.blogspot.com/2012/01/how-trak-increases-developer.html
+* [How we use A-Trak at RESAAS to increase developer productivity](http://jbueza.blogspot.com/2012/01/how-trak-increases-developer.html)
 * Continuous deployment of Azure packages
