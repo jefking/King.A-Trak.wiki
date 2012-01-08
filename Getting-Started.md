@@ -10,10 +10,10 @@ A-Trak allows you to easily synchronize different Blob containers on Windows Azu
 
 ### Features
 
-Blob &rarr; Blob
-Blob &rarr; Folder
-Folder &rarr; Blob
-Folder &rarr; Folder
+* Blob &rarr; Blob
+* Blob &rarr; Folder
+* Folder &rarr; Blob
+* Folder &rarr; Folder
 
 ### Use Cases
 
