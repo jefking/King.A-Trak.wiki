@@ -19,3 +19,7 @@ A-Trak allows you to easily synchronize different Blob containers on Windows Azu
 
 * [How we use A-Trak at RESAAS to increase developer productivity](http://jbueza.blogspot.com/2012/01/how-trak-increases-developer.html)
 * Continuous deployment of Azure packages
+
+### Gotchas
+
+* Ensure that you're naming your containers as per the (Azure Guidelines])http://msdn.microsoft.com/en-us/library/windowsazure/dd135715.aspx) -- Names with _ will not work.
