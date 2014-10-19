@@ -1,4 +1,3 @@
-### Features
 * Blob &rarr; Blob
 * Blob &rarr; Folder
 * Folder &rarr; Blob
