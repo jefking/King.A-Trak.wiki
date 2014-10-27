@@ -1,7 +1,6 @@
-* From
-  * Specify From in configuration file, if you are not dynamically passing in the From argument
-* To
-  * Specify To in configuration file, if you are not dynamically passing in the To argument
+* Source
+* Destination
+  * Pass in a class with either the Folder, or the Connection String and Container Name.
 * CreateSnapShot
   * Specify CreateSnapShot if you want to turn off Azure Blob SnapShot ability (values: true, false)
 * Synchronize
