@@ -3,6 +3,6 @@
 * Create Snapshot
   * Specify CreateSnapShot if you want to turn off Azure Blob Snapshot ability.
 * Cache Control (coming soon)
-  * Specify the cache-control header in the HTTP Response; great for integration with Azure CDN.
+  * Specify the cache-control header in the HTTP Response; perfect for Azure CDN.
 * Echo (coming soon)
   * Will delete files out of destination if they do not exist in source.
