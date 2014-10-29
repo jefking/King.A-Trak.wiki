@@ -12,6 +12,9 @@ var config = new ConfigValues()
       ConnectionString = "UseDevelopmentStorage=true;",
    },
 };
+
+var sync = new Synchronizer(config);
+await sync.Run();
 ```
 ## Azure to Windows
 ```
@@ -26,6 +29,9 @@ var config = new ConfigValues()
       Folder = "D:\\Backup"
    },
 };
+
+var sync = new Synchronizer(config);
+await sync.Run();
 ```
 ## Azure to Azure
 ```
@@ -42,6 +48,9 @@ var config = new ConfigValues()
       ConnectionString = "UseDevelopmentStorage=true;",
    },
 };
+
+var sync = new Synchronizer(config);
+await sync.Run();
 ```
 ## Windows to Windows
 ```
@@ -55,4 +64,7 @@ var config = new ConfigValues()
       Folder = "D:\\Backup"
    },
 };
+
+var sync = new Synchronizer(config);
+await sync.Run();
 ```
