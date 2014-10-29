@@ -1,5 +1,5 @@
 * Source & Destination
-  * Pass in the Folder, or the Connection String and Container Name.
+  * Pass in the **Folder**, or the **Connection String** and **Container Name**.
 * Create Snapshot
   * Create Snapshot if you want to have versioning
 * Cache Control (coming soon)
