@@ -8,6 +8,8 @@ var config = new ConfigValues()
       Folder = "C:\\Content"
    },
    Destination = {
+      ContainerName = "backup",
+      ConnectionString = "UseDevelopmentStorage=true;",
    },
 };
 ```
@@ -17,6 +19,8 @@ var config = new ConfigValues()
 {
    Direction = Direction.BlobToFolder,
    Source = {
+      ContainerName = "content",
+      ConnectionString = "UseDevelopmentStorage=true;",
    },
    Destination = {
       Folder = "D:\\Backup"
@@ -30,8 +34,12 @@ var config = new ConfigValues()
    Direction = Direction.BlobToBlob,
    CreateSnapshot = true,
    Source = {
+      ContainerName = "content",
+      ConnectionString = "UseDevelopmentStorage=true;",
    },
    Destination = {
+      ContainerName = "backup",
+      ConnectionString = "UseDevelopmentStorage=true;",
    },
 };
 ```
