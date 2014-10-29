@@ -17,9 +17,9 @@ var config = new ConfigValues()
 {
    Direction = Direction.BlobToFolder,
    Source = {
-      Folder = "C:\\Content"
    },
    Destination = {
+      Folder = "D:\\Backup"
    },
 };
 ```
@@ -30,7 +30,6 @@ var config = new ConfigValues()
    Direction = Direction.BlobToBlob,
    CreateSnapshot = true,
    Source = {
-      Folder = "C:\\Content"
    },
    Destination = {
    },
