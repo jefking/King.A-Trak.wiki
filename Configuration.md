@@ -1,6 +1,5 @@
-* Source
-* Destination
-  * Pass in a class with either the Folder, or the Connection String and Container Name.
+* Source & Destination
+  * Pass in the Folder, or the Connection String and Container Name.
 * CreateSnapShot
   * Specify CreateSnapShot if you want to turn off Azure Blob SnapShot ability (values: true, false)
 * Synchronize
