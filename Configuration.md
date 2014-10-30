@@ -1,8 +1,0 @@
-* Source & Destination
-  * Pass in the **Folder**, or the **Connection String** and **Container Name**.
-* Create Snapshot
-  * Create Snapshot if you want to have versioning
-* Cache Control (coming soon)
-  * Specify the cache-control header in the HTTP Response; perfect for Azure CDN.
-* Echo (coming soon)
-  * Will delete files out of destination if they do not exist in source.
