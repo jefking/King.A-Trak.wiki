@@ -4,6 +4,7 @@ var config = new ConfigValues()
 {
    Direction = Direction.FolderToBlob,
    CreateSnapshot = true,
+   CacheControlDuration = TimeSpan.FromDays(100).TotalSeconds,
    Source = {
       Folder = "C:\\Content"
    },
@@ -37,6 +38,7 @@ var config = new ConfigValues()
 {
    Direction = Direction.BlobToBlob,
    CreateSnapshot = true,
+   CacheControlDuration = TimeSpan.FromDays(100).TotalSeconds,
    Source = {
       ContainerName = "content",
       ConnectionString = "UseDevelopmentStorage=true;",
