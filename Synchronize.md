@@ -12,7 +12,6 @@ var config = new ConfigValues()
       ConnectionString = "UseDevelopmentStorage=true;",
    },
 };
-
 var sync = new Synchronizer(config);
 await sync.Run();
 ```
@@ -29,7 +28,6 @@ var config = new ConfigValues()
       Folder = "D:\\Backup"
    },
 };
-
 var sync = new Synchronizer(config);
 await sync.Run();
 ```
@@ -48,7 +46,6 @@ var config = new ConfigValues()
       ConnectionString = "UseDevelopmentStorage=true;",
    },
 };
-
 var sync = new Synchronizer(config);
 await sync.Run();
 ```
@@ -64,7 +61,6 @@ var config = new ConfigValues()
       Folder = "D:\\Backup"
    },
 };
-
 var sync = new Synchronizer(config);
 await sync.Run();
 ```
