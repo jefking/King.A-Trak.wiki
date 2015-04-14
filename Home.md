@@ -10,3 +10,6 @@ Move content between Windows and Azure.
 ```
 PM> Install-Package King.ATrak
 ```
+
+### [AzCopy](http://azure.microsoft.com/en-us/documentation/articles/storage-use-azcopy/)
+Make sure you check out AzCopy if you are looking a command line tool and not binaries for copying data.
